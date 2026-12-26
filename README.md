@@ -841,6 +841,7 @@
                 <div class="ban-box searchable">bullet</div>
                 <div class="ban-box searchable">chronos</div>
                 <div class="ban-box searchable">deimos</div>
+                <div class="ban-box searchable">eagle</div>
                 <div class="ban-box searchable">all shinies</div>
                 <div class="ban-box searchable">exclusive styles</div>
             </div>
